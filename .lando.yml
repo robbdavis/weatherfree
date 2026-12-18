@@ -1,0 +1,9 @@
+name: weatherfree
+proxy:
+  appserver:
+    - weatherfree.lndo.site
+services:
+  appserver:
+    type: nginx
+    webroot: .
+    ssl: true

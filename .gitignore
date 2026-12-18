@@ -1,0 +1,14 @@
+# Local dev
+.lando.local.yml
+
+# Secrets (never commit)
+.env
+*.pem
+*.key
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
